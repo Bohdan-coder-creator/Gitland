@@ -1,0 +1,4 @@
+Tovenares Mira probeerde een spreuk om de tijd terug te draaien.
+Maar per ongeluk maakte ze een nieuwe branch van het verleden.
+De geschiedenis veranderde oude fouten kwamen terug als merge conflicts!
+Gelukkig wist ze de orde te herstellen.
