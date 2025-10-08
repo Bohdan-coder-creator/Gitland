@@ -1,4 +1,6 @@
 Grote verhaallijnen:
 Hoofdstuk 1: De Draak (Sir Git)
 Hoofdstuk 2: De Schattenjacht (Ridder Bart)
+Ridder Bart herstelde de balans in Gitland door de legendarische commit te vinden.
+
 Hoofdstuk 3: De Tovenaar (Tovenares Mira)
